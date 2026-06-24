@@ -14,6 +14,7 @@ Currently, I support enterprise vendor governance initiatives across global oper
 * Established and enhanced Third-Party Risk Management (TPRM) capabilities
 * Background spanning Data Analytics, Vendor Governance, GRC and Compliance Automation
 * MCA (Cybersecurity), Jain University — Expected Aug 2026
+* Experience supporting vendor governance programs spanning 500+ vendors and strategic portfolios exceeding $90M
 
 ### Areas of Expertise
 
@@ -29,7 +30,7 @@ Currently, I support enterprise vendor governance initiatives across global oper
 
 ### Technical Interests
 
-I am currently exploring technology-enabled compliance solutions using:
+I am actively developing compliance automation and risk analytics capabilities using Python, SQL, Power BI and Google Cloud Platform (GCP) technologies.
 
 * Python
 * SQL
