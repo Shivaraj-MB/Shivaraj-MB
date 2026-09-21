@@ -50,4 +50,4 @@ Building a proof-of-concept compliance automation pipeline focused on:
 
 ### Connect
 
-LinkedIn profile and project repositories will be updated as the portfolio evolves.
+LinkedIn profile [Shivaraj M.B](https://www.linkedin.com/in/shivaraj-basavanagoudar/)
