@@ -12,7 +12,7 @@ I am an IT GRC, Third-Party Risk Management (TPRM), and Vendor Governance specia
 * **IT Controls & Regulatory Alignment:** Evaluated IT/cyber controls (access, UARs, change management, IT ops), **SOC 1 / SOC 2 Type II**, **ISO/IEC 27001**, and **BCP/DR** evidence; aligned controls across **APRA CPS 230/234**, **EU DORA**, **GDPR**, and the **EU AI Act**.
 * **GRC Systems & VMO Operations:** Built and configured **RSA Archer eGRC** modules for an ~80%-outsourced business unit (CTS, TCS, EPAM); managed Deliverables & Obligations (D&O), MSA transitions, Work Orders, invoice validation, and SharePoint + Power Automate governance repositories.
 * **Enterprise Data & Reporting Automation:** Led BI & Data Warehousing at Tesco Bengaluru across **Teradata, Hadoop, and MS SQL**, automating executive "Big 6" leadership packs via **Alteryx, SQL, Power BI/Tableau, and VBA** (Best Team Award, 2022 & 2024).
-* **Credentials:** **MCA – Cyber Security** (JAIN University, 2026 – First Class) · **ISO/IEC 27001 Lead Auditor** (2024) · **IAPP AIGP Candidate** (Exam: Dec 2026) · **MBA – Production & Operations Management** (2022).
+* **Credentials:** **MCA – Cyber Security** (JAIN University, 2026 – First Class) · **ISO/IEC 27001 Lead Auditor** (2024) · **IAPP AIGP Candidate** (Exam: Dec 2026) · **MBA – Production & Operations Management** (2022). **Batchelor of Engineering - Electronics & Communication Engineering** (2012)
 
 ---
 
