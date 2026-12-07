@@ -1,53 +1,44 @@
 # Shivaraj M. B.
 
-## Senior Vendor Risk & GRC Leader | TPRM | Compliance Automation
+### Third-Party Risk Management (TPRM) & IT GRC | Vendor Governance (VMO) | Compliance Automation
 
-I am a Governance, Risk & Compliance (GRC) professional with 15 years of enterprise experience across Vendor Risk Management, Third-Party Risk Management (TPRM), Regulatory Compliance, Data Governance and Risk Reporting.
+I am an IT GRC, Third-Party Risk Management (TPRM), and Vendor Governance specialist with **14+ years of enterprise experience** across global GCCs (**Cotality / CoreLogic**, **Tesco Bengaluru**, **MeritTrac**, and **Dell**). My work sits at the intersection of ground-level operational and cyber controls, audit readiness, and practical workflow automation.
 
-Currently, I support enterprise vendor governance initiatives across global operations, helping organizations strengthen operational resilience, regulatory compliance and third-party oversight.
+---
 
 ### Professional Highlights
 
-* Govern vendor risk and compliance activities across global vendor ecosystems
-* Experience supporting APRA-aligned governance and regulatory compliance programs
-* ISO/IEC 27001 Lead Auditor
-* Established and enhanced Third-Party Risk Management (TPRM) capabilities
-* Background spanning Data Analytics, Vendor Governance, GRC and Compliance Automation
-* MCA (Cybersecurity), Jain University — Expected Oct 2026
-* Experience supporting vendor governance programs spanning 500+ vendors and strategic portfolios exceeding $90M
+* **Enterprise TPRM & Vendor Risk Assessments:** Co-managed oversight across **500+ global vendors** (India, Philippines, ANZ, US, Europe) including a **$90M+ ANZ outsourcing portfolio**, completing **35–40 critical and high-risk VRAs annually** (Tier-1, Tier-2A, and emerging AI vendors) and hosting **Vendor Governance Committee (VGC)** reviews.
+* **IT Controls & Regulatory Alignment:** Evaluated IT/cyber controls (access, UARs, change management, IT ops), **SOC 1 / SOC 2 Type II**, **ISO/IEC 27001**, and **BCP/DR** evidence; aligned controls across **APRA CPS 230/234**, **EU DORA**, **GDPR**, and the **EU AI Act**.
+* **GRC Systems & VMO Operations:** Built and configured **RSA Archer eGRC** modules for an ~80%-outsourced business unit (CTS, TCS, EPAM); managed Deliverables & Obligations (D&O), MSA transitions, Work Orders, invoice validation, and SharePoint + Power Automate governance repositories.
+* **Enterprise Data & Reporting Automation:** Led BI & Data Warehousing at Tesco Bengaluru across **Teradata, Hadoop, and MS SQL**, automating executive "Big 6" leadership packs via **Alteryx, SQL, Power BI/Tableau, and VBA** (Best Team Award, 2022 & 2024).
+* **Credentials:** **MCA – Cyber Security** (JAIN University, 2026 – First Class) · **ISO/IEC 27001 Lead Auditor** (2024) · **IAPP AIGP Candidate** (Exam: Dec 2026) · **MBA – Production & Operations Management** (2022).
 
-### Areas of Expertise
+---
 
-* Third-Party Risk Management (TPRM)
-* Vendor Risk Management
-* Regulatory Compliance
-* APRA Governance Frameworks
-* ISO 27001 Controls
-* Cyber Risk Reviews
-* Risk Reporting & Analytics
-* RSA Archer
-* Continuous Control Monitoring
+### Core Domains & Technical Stack
 
-### Technical Interests
+| Domain | Hands-On Capabilities & Tools |
+| :--- | :--- |
+| **IT GRC, TPRM & AI Governance** | Vendor Risk Assessments (VRA), VGC Governance, ISO/IEC 27001, SOC 1/2 Reviews, APRA CPS 230/234, EU DORA, GDPR, EU AI Act, Control Testing & Remediation |
+| **VMO & GRC Platforms** | RSA Archer (eGRC), SharePoint Governance Repositories, Deliverables & Obligations (D&O), MSA & Work Order Controls, Audit Readiness |
+| **Enterprise Data & Automation *(Production)*** | Power Automate, MS SQL Server, Alteryx, Power BI, Tableau, Excel VBA, Teradata, Hadoop |
+| **AI & Cloud Automation *(Capstone / PoC)*** | Python (Pandas), Google Cloud Platform (GCP Document AI), Human-in-the-Loop (HITL) Risk Scoring, Continuous Control Monitoring (CCM) |
 
-I am actively developing compliance automation and risk analytics capabilities using Python, SQL, Power BI and Google Cloud Platform (GCP) technologies.
+---
 
-* Python
-* SQL
-* Power BI
-* Google Cloud Platform (GCP)
-* Document AI
-* Risk Analytics & Automation
+### Featured Build (Completed MCA Capstone & Hackathon Concept)
 
-### Current Academic Project
+* **[GRC-Continuous-Control-Automation](https://github.com/Shivaraj-MB/GRC-Continuous-Control-Automation)** — Evolved from my **2nd-place internal Hackathon AI VRA concept** (targeting 75–80% manual analysis-time reduction) into a completed **Grade A+ MCA Cybersecurity Capstone**:
+  * **Ingest:** Extracts structured evidence from 30 synthetic multi-framework audit PDFs (ISO 27001, SOC 2, NIST CSF, CIS, MITRE) via **GCP Document AI Form Parser**.
+  * **Score & Govern:** Runs an idempotent **Python (Pandas)** upsert risk-scoring engine with a **Human-in-the-Loop (HITL)** override registry.
+  * **Monitor:** Feeds an executive **Power BI** Continuous Control Monitoring (CCM) dashboard.
 
-Building a proof-of-concept compliance automation pipeline focused on:
-
-* Intelligent document processing
-* Vendor compliance evidence extraction
-* Risk scoring and analytics
-* Continuous monitoring concepts
+---
 
 ### Connect
 
-LinkedIn profile [Shivaraj M.B](https://www.linkedin.com/in/shivaraj-basavanagoudar/)
+* **LinkedIn:** [Shivaraj M B](https://www.linkedin.com/in/shivaraj-basavanagoudar/) *(replace with your exact LinkedIn URL)*
+* **Location:** Bengaluru, India *(Available immediately for Full-Time & C2H opportunities across IT GRC, TPRM, GRC Automation, and Vendor Governance)*
+
+> *Disclaimer: All code, workflows, templates, and datasets published on this GitHub profile are personal, educational, and 100% synthetic. They do not contain, reference, or represent proprietary data or intellectual property from any current or former employer.*
