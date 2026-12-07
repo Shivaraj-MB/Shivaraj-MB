@@ -38,7 +38,7 @@ I am an IT GRC, Third-Party Risk Management (TPRM), and Vendor Governance specia
 
 ### Connect
 
-* **LinkedIn:** [Shivaraj M B](https://www.linkedin.com/in/shivaraj-basavanagoudar/) *(replace with your exact LinkedIn URL)*
+* **LinkedIn:** [Shivaraj M B](https://www.linkedin.com/in/shivaraj-basavanagoudar/)
 * **Location:** Bengaluru, India *(Available immediately for Full-Time & C2H opportunities across IT GRC, TPRM, GRC Automation, and Vendor Governance)*
 
 > *Disclaimer: All code, workflows, templates, and datasets published on this GitHub profile are personal, educational, and 100% synthetic. They do not contain, reference, or represent proprietary data or intellectual property from any current or former employer.*
